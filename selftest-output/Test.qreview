@@ -1,0 +1,118 @@
+{
+  "app": "Q-Review",
+  "version": 1,
+  "saved": "2026-12-04T16:00:49",
+  "video": {
+    "path": "/var/folders/q2/p1t6rgxj5fj32g1dc7dmd49r0000gn/T/qreview-selftest-38_bi2pe/Q-Recorder 2026-10-24 20-00-00.mov",
+    "name": "Q-Recorder 2026-10-24 20-00-00.mov",
+    "relative": "Q-Recorder 2026-10-24 20-00-00.mov"
+  },
+  "trim": {
+    "in": 0.5,
+    "out": 10.0,
+    "locked": true
+  },
+  "overlayEnabled": true,
+  "defaultDuration": 5.0,
+  "layout": {
+    "window": [
+      1400,
+      860
+    ],
+    "maximized": false,
+    "panels": [
+      380,
+      1018
+    ],
+    "timeline": [
+      550,
+      230
+    ]
+  },
+  "style": {
+    "fontScale": 1.0,
+    "maxStacked": 4,
+    "showName": true,
+    "opacity": 0.72
+  },
+  "profiles": [
+    {
+      "id": "5173eb27c43a",
+      "name": "Notes",
+      "color": "#E5484D",
+      "showOnVideo": true
+    },
+    {
+      "id": "f0c1dd6bf588",
+      "name": "Lighting",
+      "color": "#F5A524",
+      "showOnVideo": true
+    },
+    {
+      "id": "7125206f6240",
+      "name": "Sound",
+      "color": "#3E9BFF",
+      "showOnVideo": true
+    },
+    {
+      "id": "cbc99bc9c023",
+      "name": "Stage manager",
+      "color": "#46A758",
+      "showOnVideo": true
+    }
+  ],
+  "comments": [
+    {
+      "id": "ed3490741cc8",
+      "profileId": "5173eb27c43a",
+      "text": "Light cue 12 comes too early",
+      "start": 1.0,
+      "duration": 5.0,
+      "recordingTime": "00:00:01.000",
+      "onVideo": true,
+      "x": null,
+      "y": null,
+      "author": "",
+      "created": "2026-12-04T16:00:49"
+    },
+    {
+      "id": "5994bec44b62",
+      "profileId": "7125206f6240",
+      "text": "The music fade should be slower – try 5 seconds instead of 3, and keep the vocal on top",
+      "start": 2.0,
+      "duration": 5.0,
+      "recordingTime": "00:00:02.000",
+      "onVideo": true,
+      "x": null,
+      "y": null,
+      "author": "",
+      "created": "2026-12-04T16:00:49"
+    },
+    {
+      "id": "2776319f50f7",
+      "profileId": "f0c1dd6bf588",
+      "text": "Placed by hand, top right",
+      "start": 2.5,
+      "duration": 5.0,
+      "recordingTime": "00:00:02.500",
+      "onVideo": true,
+      "x": 0.62,
+      "y": 0.08,
+      "author": "",
+      "created": "2026-12-04T16:00:49"
+    },
+    {
+      "id": "97c4694ea7a0",
+      "profileId": "cbc99bc9c023",
+      "text": "Not on video",
+      "start": 3.0,
+      "duration": 5.0,
+      "recordingTime": "00:00:03.000",
+      "onVideo": false,
+      "x": null,
+      "y": null,
+      "author": "",
+      "created": "2026-12-04T16:00:49"
+    }
+  ]
+}

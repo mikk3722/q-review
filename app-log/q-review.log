@@ -1,0 +1,42 @@
+16:02:42  Start – dist/Q-Review.app/Contents/MacOS/Q-Review --selftest /Users/runner/work/q-review/q-review/exe-selftest
+16:02:42  Python 3.11.9 · macOS-26.7.2-arm64-arm-64bit · machine arm64 · frozen=True
+16:02:42  Qt 6.12.0 · PyQt 6.12.1
+16:02:42  Multimedia plugins: ['libffmpegmediaplugin.dylib', 'libdarwinmediaplugin.dylib']
+16:02:42  Q-Review 0.2.7
+16:02:42  Qt platform: offscreen
+16:02:43  Qt: Using Qt multimedia with FFmpeg version 9.0.2 LGPL version 2.1 or later
+16:02:43  Qt: Populating font family aliases took 64 ms. Replace uses of missing font family "Sans Serif" with one that exists to avoid this cost. 
+16:02:43  Qt: This plugin does not support propagateSizeHints()
+16:02:43  Qt: This plugin does not support propagateSizeHints()
+16:02:43  Qt: QWidget::setWindowModified: The window title does not contain a '[*]' placeholder
+16:02:43  Qt: QWidget::setWindowModified: The window title does not contain a '[*]' placeholder
+16:02:43  Qt: QWidget::setWindowModified: The window title does not contain a '[*]' placeholder
+16:02:43  Qt: QWidget::setWindowModified: The window title does not contain a '[*]' placeholder
+16:02:43  Qt: QWidget::setWindowModified: The window title does not contain a '[*]' placeholder
+16:02:43  Qt: QWidget::setWindowModified: The window title does not contain a '[*]' placeholder
+16:02:43  Qt: QWidget::setWindowModified: The window title does not contain a '[*]' placeholder
+16:02:43  Qt: QWidget::setWindowModified: The window title does not contain a '[*]' placeholder
+16:02:43  Qt: QWidget::setWindowModified: The window title does not contain a '[*]' placeholder
+16:02:43  Qt: QWidget::setWindowModified: The window title does not contain a '[*]' placeholder
+16:02:43  Qt: QWidget::setWindowModified: The window title does not contain a '[*]' placeholder
+16:02:43  Qt: QWidget::setWindowModified: The window title does not contain a '[*]' placeholder
+16:02:43  Qt: QWidget::setWindowModified: The window title does not contain a '[*]' placeholder
+16:02:43  Qt: QWidget::setWindowModified: The window title does not contain a '[*]' placeholder
+16:02:45  Qt: QWidget::setWindowModified: The window title does not contain a '[*]' placeholder
+16:02:45  Qt: QRhi *(anonymous namespace)::ThreadLocalRhiHolder::ensureRhi(QRhi::Implementation) : No RHI backend. Using CPU conversion.
+16:02:47  Qt: QWidget::setWindowModified: The window title does not contain a '[*]' placeholder
+16:02:50  Qt: QWidget::setWindowModified: The window title does not contain a '[*]' placeholder
+16:02:50  Qt: QWidget::setWindowModified: The window title does not contain a '[*]' placeholder
+16:02:53  Qt: QObject::disconnect: wildcard call disconnects from destroyed signal of QFFmpeg::VideoRenderer::unnamed
+16:02:53  Qt: QObject::disconnect: wildcard call disconnects from destroyed signal of QFFmpeg::AudioRenderer::unnamed
+16:02:53  Qt: QObject::disconnect: wildcard call disconnects from destroyed signal of QFFmpeg::StreamDecoder::unnamed
+16:02:53  Qt: QObject::disconnect: wildcard call disconnects from destroyed signal of QFFmpeg::StreamDecoder::unnamed
+16:02:53  Qt: QObject::disconnect: wildcard call disconnects from destroyed signal of QFFmpeg::Demuxer::unnamed
+16:02:54  Qt: QWidget::setWindowModified: The window title does not contain a '[*]' placeholder
+16:02:54  Qt: QWidget::setWindowModified: The window title does not contain a '[*]' placeholder
+16:02:55  Qt: QObject::disconnect: wildcard call disconnects from destroyed signal of QFFmpeg::VideoRenderer::unnamed
+16:02:55  Qt: QObject::disconnect: wildcard call disconnects from destroyed signal of QFFmpeg::AudioRenderer::unnamed
+16:02:55  Qt: QObject::disconnect: wildcard call disconnects from destroyed signal of QFFmpeg::StreamDecoder::unnamed
+16:02:55  Qt: QObject::disconnect: wildcard call disconnects from destroyed signal of QFFmpeg::StreamDecoder::unnamed
+16:02:55  Qt: QObject::disconnect: wildcard call disconnects from destroyed signal of QFFmpeg::Demuxer::unnamed
+16:02:55  Qt: QWidget::setWindowModified: The window title does not contain a '[*]' placeholder

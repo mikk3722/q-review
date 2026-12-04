@@ -1,0 +1,42 @@
+16:00:47  Start – q_review.py --selftest selftest-output
+16:00:47  Python 3.11.9 · macOS-26.7.2-arm64-arm-64bit · machine arm64 · frozen=False
+16:00:47  Qt 6.12.0 · PyQt 6.12.1
+16:00:47  Multimedia plugins: ['libffmpegmediaplugin.dylib', 'libdarwinmediaplugin.dylib']
+16:00:48  Q-Review 0.2.7
+16:00:48  Qt platform: offscreen
+16:00:49  Qt: Using Qt multimedia with FFmpeg version 9.0.2 LGPL version 2.1 or later
+16:00:49  Qt: Populating font family aliases took 78 ms. Replace uses of missing font family "Sans Serif" with one that exists to avoid this cost. 
+16:00:49  Qt: This plugin does not support propagateSizeHints()
+16:00:49  Qt: This plugin does not support propagateSizeHints()
+16:00:49  Qt: QWidget::setWindowModified: The window title does not contain a '[*]' placeholder
+16:00:49  Qt: QWidget::setWindowModified: The window title does not contain a '[*]' placeholder
+16:00:49  Qt: QWidget::setWindowModified: The window title does not contain a '[*]' placeholder
+16:00:49  Qt: QWidget::setWindowModified: The window title does not contain a '[*]' placeholder
+16:00:49  Qt: QWidget::setWindowModified: The window title does not contain a '[*]' placeholder
+16:00:49  Qt: QWidget::setWindowModified: The window title does not contain a '[*]' placeholder
+16:00:49  Qt: QWidget::setWindowModified: The window title does not contain a '[*]' placeholder
+16:00:49  Qt: QWidget::setWindowModified: The window title does not contain a '[*]' placeholder
+16:00:49  Qt: QWidget::setWindowModified: The window title does not contain a '[*]' placeholder
+16:00:49  Qt: QWidget::setWindowModified: The window title does not contain a '[*]' placeholder
+16:00:49  Qt: QWidget::setWindowModified: The window title does not contain a '[*]' placeholder
+16:00:49  Qt: QWidget::setWindowModified: The window title does not contain a '[*]' placeholder
+16:00:49  Qt: QWidget::setWindowModified: The window title does not contain a '[*]' placeholder
+16:00:49  Qt: QWidget::setWindowModified: The window title does not contain a '[*]' placeholder
+16:00:51  Qt: QWidget::setWindowModified: The window title does not contain a '[*]' placeholder
+16:00:51  Qt: QRhi *(anonymous namespace)::ThreadLocalRhiHolder::ensureRhi(QRhi::Implementation) : No RHI backend. Using CPU conversion.
+16:00:53  Qt: QWidget::setWindowModified: The window title does not contain a '[*]' placeholder
+16:00:56  Qt: QWidget::setWindowModified: The window title does not contain a '[*]' placeholder
+16:00:56  Qt: QWidget::setWindowModified: The window title does not contain a '[*]' placeholder
+16:00:59  Qt: QObject::disconnect: wildcard call disconnects from destroyed signal of QFFmpeg::VideoRenderer::unnamed
+16:00:59  Qt: QObject::disconnect: wildcard call disconnects from destroyed signal of QFFmpeg::AudioRenderer::unnamed
+16:00:59  Qt: QObject::disconnect: wildcard call disconnects from destroyed signal of QFFmpeg::StreamDecoder::unnamed
+16:00:59  Qt: QObject::disconnect: wildcard call disconnects from destroyed signal of QFFmpeg::StreamDecoder::unnamed
+16:00:59  Qt: QObject::disconnect: wildcard call disconnects from destroyed signal of QFFmpeg::Demuxer::unnamed
+16:00:59  Qt: QWidget::setWindowModified: The window title does not contain a '[*]' placeholder
+16:00:59  Qt: QWidget::setWindowModified: The window title does not contain a '[*]' placeholder
+16:01:00  Qt: QObject::disconnect: wildcard call disconnects from destroyed signal of QFFmpeg::VideoRenderer::unnamed
+16:01:00  Qt: QObject::disconnect: wildcard call disconnects from destroyed signal of QFFmpeg::AudioRenderer::unnamed
+16:01:00  Qt: QObject::disconnect: wildcard call disconnects from destroyed signal of QFFmpeg::StreamDecoder::unnamed
+16:01:00  Qt: QObject::disconnect: wildcard call disconnects from destroyed signal of QFFmpeg::StreamDecoder::unnamed
+16:01:00  Qt: QObject::disconnect: wildcard call disconnects from destroyed signal of QFFmpeg::Demuxer::unnamed
+16:01:00  Qt: QWidget::setWindowModified: The window title does not contain a '[*]' placeholder
