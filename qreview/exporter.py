@@ -272,10 +272,12 @@ def build_video_command(project: Project, opts: ExportOptions, out_path: str, wo
         cmd += ["-vf", scale + ",format=yuv420p", "-map", "0:v:0"]
     cmd += ["-map", "0:a?"]
 
-    if opts.comment_mode == "subs" and p.items:
+    subs = [t for t in p.items if project.visible_on_video(t.comment)]
+    if opts.comment_mode == "subs" and subs:
         srt = os.path.join(work, "comments.srt")
         with open(srt, "w", encoding="utf-8") as f:
-            f.write(make_srt(project, p))
+            # Only what is shown on the video – the same comments as when they are burned in
+            f.write(make_srt(project, ExportPlan(p.window_start, p.window_end, p.shift, subs)))
         # Inputs must come before the output options: insert the subtitle input after the others.
         insert_at = cmd.index("-filter_complex") if "-filter_complex" in cmd else cmd.index("-vf")
         cmd[insert_at:insert_at] = ["-i", srt]

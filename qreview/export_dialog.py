@@ -248,7 +248,8 @@ class ExportDialog(QDialog):
         self._remember(o)
         self.settings.setValue("export/ownFolder", self.own_folder.isChecked())
         clean = "".join(ch for ch in o.basename if ch not in '<>:"/\\|?*').strip() or "Export"
-        exts = [".pdf", ".txt", ".srt", ".csv", ".json"] + ([".mp4"] if o.video else [])
+        exts = [e for e, on in ((".pdf", o.pdf), (".srt", o.srt), (".csv", o.csv), (".json", o.json),
+                                (".mp4", o.video)) if on]
         own = self.own_folder.isChecked()
 
         # Does an export with this name exist already? Then ask.
@@ -400,7 +401,14 @@ class ExportDialog(QDialog):
             except Exception:
                 pass
             self._cleanup()
-        self.reject()
+        super().reject()
+
+    def reject(self):
+        """Esc and the window's close button: while the video is exported, ask first (as Cancel does)."""
+        if self.proc:
+            self.cancel()
+            return
+        super().reject()
 
     def closeEvent(self, e):
         if self.proc:

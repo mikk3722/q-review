@@ -20,9 +20,9 @@ jobs:
       # Azure Artifact Signing – the Windows files are signed when these secrets exist (see README)
       AZURE_CLIENT_ID: ${{ secrets.AZURE_CLIENT_ID }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v6
 
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: '3.11'
 
@@ -181,7 +181,7 @@ jobs:
           git -c user.name=github-actions -c user.email=actions@github.com commit -q -m "Self-test ${{ github.run_number }} ($RUNNER_OS)" || exit 0
           git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" results:selftest-$RUNNER_OS
 
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v6
         if: always()
         with:
           name: selftest-windows
@@ -189,7 +189,7 @@ jobs:
             selftest-output
             exe-selftest
 
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v6
         with:
           name: Q-Review-windows
           path: |
@@ -202,9 +202,9 @@ jobs:
     permissions:
       contents: write
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v6
 
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: '3.11'
 
@@ -377,7 +377,7 @@ jobs:
           git -c user.name=github-actions -c user.email=actions@github.com commit -q -m "Self-test ${{ github.run_number }} ($RUNNER_OS)" || exit 0
           git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" results:selftest-$RUNNER_OS
 
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v6
         if: always()
         with:
           name: selftest-macos
@@ -385,7 +385,7 @@ jobs:
             selftest-output
             exe-selftest
 
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v6
         with:
           name: Q-Review-macos
           path: Q-Review-macos.dmg
@@ -397,9 +397,9 @@ jobs:
     permissions:
       contents: write
     steps:
-      - uses: actions/download-artifact@v4
+      - uses: actions/download-artifact@v7
 
-      - uses: softprops/action-gh-release@v2
+      - uses: softprops/action-gh-release@v3
         with:
           name: Q-Review ${{ github.ref_name }}
           body: |

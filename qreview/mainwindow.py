@@ -187,6 +187,7 @@ class MainWindow(QMainWindow):
         self._autosave_timer.setSingleShot(True)
         self._autosave_timer.setInterval(2500)
         self._autosave_timer.timeout.connect(self._autosave)
+        self._claim_instance()
         self.refresh_all()
         self._update_title()
         QTimer.singleShot(400, self._offer_recovery)
@@ -1143,12 +1144,26 @@ class MainWindow(QMainWindow):
     # ── Autosave and recovery ──
 
     @staticmethod
-    def recovery_path() -> str:
+    def _data_dir() -> str:
         from PyQt6.QtCore import QStandardPaths
         base = QStandardPaths.writableLocation(QStandardPaths.StandardLocation.AppLocalDataLocation) \
             or os.path.join(os.path.expanduser("~"), ".q-review")
         os.makedirs(base, exist_ok=True)
-        return os.path.join(base, "recovery" + FILE_EXT)
+        return base
+
+    def _claim_instance(self):
+        """The first Q-Review that runs owns the recovery file. A second one open at the same time
+        (e.g. after double-clicking another project) keeps its own, so they never touch each other's work."""
+        from PyQt6.QtCore import QLockFile
+        self._instance_lock = QLockFile(os.path.join(self._data_dir(), "running.lock"))
+        self._instance_lock.setStaleLockTime(0)   # a crashed Q-Review's lock is taken over (Qt checks the process)
+        self.primary_instance = self._instance_lock.tryLock(200)
+
+    def recovery_path(self) -> str:
+        if not hasattr(self, "primary_instance"):
+            self._claim_instance()
+        name = "recovery" if self.primary_instance else f"recovery-{os.getpid()}"
+        return os.path.join(self._data_dir(), name + FILE_EXT)
 
     def autosave_enabled(self) -> bool:
         return self.settings.value("autosave", True, bool)
@@ -1182,7 +1197,7 @@ class MainWindow(QMainWindow):
 
     def _offer_recovery(self):
         path = self.recovery_path()
-        if self.quiet or not os.path.exists(path):
+        if self.quiet or not self.primary_instance or not os.path.exists(path):
             return
         try:
             import json
@@ -1703,5 +1718,7 @@ class MainWindow(QMainWindow):
         self._save_layout_settings()
         self._autosave_timer.stop()
         self._clear_recovery()   # closed on purpose: nothing to restore next time
+        if getattr(self, "_instance_lock", None) is not None and self.primary_instance:
+            self._instance_lock.unlock()
         self.player.stop()
         e.accept()

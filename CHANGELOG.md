@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.2.7 – not released yet
+- Export: Esc (or closing the window) while the video is exported now asks first, like Cancel – before,
+  it closed at once and cut FFmpeg off.
+- Subtitle track: only comments shown on the video (as when they are burned in); "not on video" comments
+  stay out.
+- Export: "already exists" only looks at the file types this export writes.
+- Two Q-Review windows open at the same time no longer share one recovery file.
+- The audio waveform is made once per video and reused (no new temporary file at every start).
+- The build uses the current GitHub Actions (Node 24).
+
 ## 0.2.6 – 2026-11-01
 - PDF layout (*Export → Edit layout …*) with a live preview: columns (on/off, order, own headings),
   title, subtitle and note, info line, summary per role, one section per role, role colour as stripe and/or

@@ -111,7 +111,14 @@ def make_waveform(path: str, width: int = 4000, height: int = 80) -> str | None:
     ff = ffmpeg_path()
     if not ff:
         return None
-    out = os.path.join(tempfile.gettempdir(), f"qreview-wave-{abs(hash(path)) % 10**10}-{width}.png")
+    import hashlib
+    key = hashlib.md5(os.path.abspath(path).encode("utf-8")).hexdigest()[:16]
+    out = os.path.join(tempfile.gettempdir(), f"qreview-wave-{key}-{width}.png")
+    try:   # already made for this video (and the video has not changed since)
+        if os.path.getsize(out) > 0 and os.path.getmtime(out) >= os.path.getmtime(path):
+            return out
+    except OSError:
+        pass
     cmd = [ff, "-hide_banner", "-v", "error", "-y", "-i", path, "-filter_complex",
            f"[0:a:0]aformat=channel_layouts=mono,showwavespic=s={width}x{height}:colors=0x9AA7B8:scale=sqrt",
            "-frames:v", "1", out]
