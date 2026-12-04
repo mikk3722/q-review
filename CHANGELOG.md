@@ -1,6 +1,6 @@
 # Changelog
 
-## 0.2.7 – not released yet
+## 0.2.7 – 2026-12-04
 - Export: Esc (or closing the window) while the video is exported now asks first, like Cancel – before,
   it closed at once and cut FFmpeg off.
 - Subtitle track: only comments shown on the video (as when they are burned in); "not on video" comments
